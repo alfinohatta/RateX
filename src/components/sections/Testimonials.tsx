@@ -3,22 +3,22 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    name: 'Dr. Evelyn Reed',
-    title: 'Founder, Quant-Chain Capital',
+    name: 'Alexei Volkov',
+    title: 'Head of DeFi, Hyperion Quantitative',
     avatarId: 'testimonial-avatar-1',
-    quote: 'The WebSocket API provided by RateX 3D is best-in-class. Low-latency, reliable data streams are essential for our algorithmic strategies. Their infrastructure has become a core dependency for our on-chain market-making operations.',
+    quote: 'The atomicity of trades and the integrity of the oracle feeds on RateX 3D are unparalleled. Their WebSocket API provides the low-latency, granular data we need to execute our most sensitive arbitrage strategies. It\'s institutional-grade infrastructure for a decentralized world.',
   },
   {
-    name: 'Javier "Santi" Santos',
-    title: 'DeFi Power User & Educator',
+    name: 'Dr. Anya Sharma',
+    title: 'Author, "The Decentralized Mandate"',
     avatarId: 'testimonial-avatar-2',
-    quote: 'I teach my community to manage risk intelligently. The isolated collateral and predictable liquidation model on RateX 3D make it an excellent tool for demonstrating advanced hedging techniques without exposing users to catastrophic losses. It\'s power with safety rails.',
+    quote: 'I use RateX 3D as a case study for proper protocol design. The concept of isolated collateral and partial liquidations is a significant evolution in on-chain risk management. It demonstrates how to provide leverage without introducing systemic risk—a crucial lesson for the entire space.',
   },
   {
-    name: 'Kenji Tanaka',
-    title: 'Lead Strategist, Nexus Treasury',
+    name: 'DAO Treasury Committee',
+    title: 'Nexus Protocol',
     avatarId: 'testimonial-avatar-3',
-    quote: 'As a DAO, our primary concern is security and decentralization. RateX 3D\'s non-custodial nature and extensive audit history were non-negotiable for us. We now use it to hedge our multi-million dollar stablecoin exposure against de-pegging events.',
+    quote: 'As fiduciaries of a multi-million dollar treasury, our primary mandate is capital preservation. RateX 3D\'s non-custodial architecture and exhaustive audit record made it the only acceptable venue for hedging our ETH and stablecoin holdings. The protocol\'s security posture is impeccable.',
   },
 ];
 
@@ -28,10 +28,10 @@ export default function Testimonials() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            From the Pioneers at the Forefront
+            Trusted by the Architects of On-Chain Finance
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Our protocol is battle-tested by the most demanding users in decentralized finance—from quantitative hedge funds to the treasuries of leading DAOs. Hear why they choose RateX 3D to execute their most critical strategies.</p>
+            <p>Our protocol is engineered for the most demanding participants in DeFi. We are battle-tested and validated by the quantitative funds, DAO treasuries, and security researchers who are actively building the future of finance. Read their unfiltered assessments of our protocol.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

@@ -1,9 +1,9 @@
 const partnerLogos = [
-  { id: 'partner-logo-1', name: 'Quantum Oracle Solutions' },
-  { id: 'partner-logo-2', name: 'Aegis Security Audits' },
-  { id: 'partner-logo-3', name: 'Infinita Capital' },
-  { id: 'partner-logo-4', name: 'Etherflow Analytics' },
-  { id: 'partner-logo-5', name: 'Node Guardians Inc.' },
+  { id: 'partner-logo-1', name: 'Chainlink Oracle Network' },
+  { id: 'partner-logo-2', name: 'ConsenSys Diligence' },
+  { id: 'partner-logo-3', name: 'Polychain Capital' },
+  { id: 'partner-logo-4', name: 'Nansen On-Chain Analytics' },
+  { id: 'partner-logo-5', name: 'Immunefi Security' },
 ];
 
 export default function Partners() {
@@ -12,10 +12,10 @@ export default function Partners() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            The Pillars of Our Ecosystem
+            Our Core Infrastructure & Security Partners
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>A resilient protocol cannot be built in a silo. We collaborate with the industry's most trusted names in oracle services, smart contract auditing, venture capital, and on-chain data analytics to ensure the integrity, security, and performance of RateX 3D.</p>
+            <p>A decentralized protocol's resilience is a function of its ecosystem. We have forged deep integrations with the undisputed leaders in blockchain infrastructure, security auditing, and on-chain intelligence. These partnerships are not marketing affiliations; they are foundational pillars that ensure the security, reliability, and integrity of RateX 3D.</p>
           </div>
         </div>
         <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">

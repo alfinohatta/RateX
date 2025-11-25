@@ -2,19 +2,24 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 
 const events = [
     {
-        title: 'Protocol Deep Dive: The Liquidation Engine',
-        date: 'October 25, 2024 - Virtual Webinar',
-        description: 'Join our core developers for a granular exploration of our novel liquidation mechanism. We will cover the mathematical models, fail-safes, and gas optimization techniques that keep our protocol solvent under extreme market stress.'
+        title: 'Technical AMA: The RateX 3D Dynamic Collateralization Engine',
+        date: 'October 30, 2024 - Encrypted Livestream',
+        description: 'A live, in-depth session with our Head of Research. We will deconstruct the mathematical framework behind our real-time volatility-based collateral adjustments and answer technical questions from the developer community. A deep understanding of financial calculus is recommended.'
     },
     {
-        title: 'Community Governance Call: Q1 2025 Roadmap',
-        date: 'November 15, 2024 - Discord Stage',
-        description: 'This is a crucial governance call where token holders will vote on key development priorities for the upcoming quarter, including proposals for new synthetic asset collections and adjustments to fee structures.'
+        title: 'Governance Mandate: Q1 2025 Parameter Adjustments',
+        date: 'November 20, 2024 - On-Chain Vote & Discord Town Hall',
+        description: 'A critical governance event where token holders will vote on proposed adjustments to protocol risk parameters, including leverage caps and liquidation fees for new asset collections. The vote will be followed by a town hall to discuss the implications.'
     },
     {
-        title: 'Devcon Southeast Asia: Building Capital-Efficient Structured Products',
-        date: 'December 8, 2024 - Bangkok, Thailand',
-        description: 'RateX 3D will be leading a technical workshop for developers. Learn how to compose our synthetic asset primitives to create your own structured products, such as automated delta-neutral strategies and yield-generating vaults.'
+        title: 'Workshop at ETHGlobal: Composable Risk Management Primitives',
+        date: 'December 12, 2024 - Singapore',
+        description: 'Our protocol engineers will lead a workshop for advanced developers on how to use RateX 3D\'s synthetic assets as primitives to build novel, complex financial products like delta-neutral farming strategies and exotic derivatives.'
+    },
+    {
+        title: 'Security Summit: Post-Mortem on Simulated "Black Swan" Event',
+        date: 'January 15, 2025 - Virtual Webinar',
+        description: 'A transparent review of our latest internal security exercise, where we simulated a catastrophic market crash and oracle failure. We will present data on protocol performance, liquidation engine efficiency, and the successful execution of all fail-safes.'
     }
 ];
 
@@ -24,10 +29,10 @@ export default function Events() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Join the Conversation, Shape the Protocol
+            Protocol Evolution & Community Engagement
           </h2>
            <div className="mt-4 text-lg text-muted-foreground">
-            <p>We believe in building in public. Our virtual and in-person events are opportunities for our community to engage directly with the core team, contribute to the protocol's evolution, and connect with other innovators in the space.</p>
+            <p>We adhere to a philosophy of "building in the open," a commitment that extends beyond open-source code. Our public forums, technical workshops, and governance calls are integral to the protocol's security and development. We invite experts and enthusiasts to participate, scrutinize our work, and contribute to the future of decentralized finance.</p>
           </div>
         </div>
         <div className="max-w-4xl mx-auto space-y-8">

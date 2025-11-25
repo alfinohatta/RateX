@@ -5,14 +5,14 @@ export default function About() {
         <div className="grid md:grid-cols-1 gap-12 items-center">
           <div className="space-y-6 text-center">
             <h2 className="text-3xl font-bold tracking-tight text-primary">
-              Forged in Code, Secured by Math
+              Engineered from First Principles, Verified by Cryptography
             </h2>
             <div className="text-lg text-muted-foreground max-w-4xl mx-auto space-y-4">
                <p>
-                RateX 3D is not merely a platform; it's a protocol born from first principles. Our team—a collective of quantitative analysts, security-obsessed engineers, and DeFi veterans—set out to solve the core challenges of on-chain derivatives: capital inefficiency, fragmentation, and user risk. We engineered a novel synthetic asset engine that provides deep liquidity and minimizes slippage, all while ensuring your collateral is secure and your potential losses are strictly limited to your initial deposit.
+                RateX 3D is the culmination of a rigorous, research-driven approach to decentralized finance. Our team—comprising specialists in cryptographic security, quantitative finance, and high-frequency trading systems—re-architected the synthetic derivatives model from the ground up. We identified critical failure points in existing DeFi protocols, such as cascading liquidations, oracle dependency risks, and inefficient capital allocation. Our response is a novel, state-of-the-art protocol that isolates risk at the position level and utilizes a multi-layered oracle aggregation system to ensure price feed integrity, even under extreme market duress.
               </p>
               <p>
-                Our philosophy is rooted in radical transparency and user empowerment. Every line of code is open-source, every mechanism is detailed in our whitepaper, and every position is managed by immutable smart contracts. We are committed to building a foundational piece of DeFi infrastructure that is not only powerful but also resilient, censorship-resistant, and governed by its community of users. Join us in building a truly open financial future.
+                Our core philosophy is built upon the pillars of mathematical proof, algorithmic transparency, and user sovereignty. The entire system operates on a deterministic state machine governed by immutable smart contracts, formally verified to be free of common exploit vectors. We do not just build a platform; we are cultivating a credibly neutral financial primitive designed for resilience and longevity. This is an open-source, community-governed infrastructure poised to become a foundational layer for a new generation of decentralized financial products.
               </p>
             </div>
           </div>

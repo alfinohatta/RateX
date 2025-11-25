@@ -7,24 +7,24 @@ import {
 
 const faqItems = [
   {
-    question: 'How are the prices for synthetic assets determined?',
-    answer: 'Our synthetic asset prices are anchored to high-fidelity, tamper-resistant price feeds from multiple leading oracle providers. We use a time-weighted average price (TWAP) model to protect against short-term oracle manipulation and flash loan attacks, ensuring the protocol reflects fair market value.'
+    question: 'How does RateX 3D prevent oracle manipulation and front-running?',
+    answer: 'We employ a multi-faceted defense strategy. Price feeds are aggregated from multiple independent oracle networks and cross-referenced with on-chain TWAP (Time-Weighted Average Price) oracles from decentralized exchanges. Furthermore, our protocol integrates a commit-reveal scheme for trade execution, which makes it prohibitively expensive for miners or validators to front-run user transactions.'
   },
   {
-    question: 'What is a "dynamic collateralization ratio" and why does it matter?',
-    answer: 'Unlike platforms that use a static collateral ratio, RateX 3D employs a dynamic system that algorithmically adjusts the required collateral based on the real-time volatility of the underlying asset. This means higher collateral during market turbulence and lower collateral in stable conditions, maximizing capital efficiency without sacrificing security.'
+    question: 'What differentiates your "dynamic collateralization" from standard models?',
+    answer: 'Unlike static collateral ratios (e.g., a fixed 150%), our system uses a dynamic model that algorithmically adjusts the required collateral in real-time based on the observed volatility of the underlying asset. This is calculated using a GARCH (Generalized Autoregressive Conditional Heteroskedasticity) model, allowing for maximum capital efficiency during low-volatility periods while automatically increasing security during market turbulence.'
   },
   {
-    question: 'What happens during a liquidation event? Are there penalties?',
-    answer: 'If a position becomes undercollateralized, our automated liquidation engine sells just enough collateral to bring the position back to a healthy ratio. Liquidators are incentivized by a small fee, which is taken from the position\'s collateral. This fee is the only penalty; there are no platform-wide socialized losses.'
+    question: 'Explain the liquidation process. What is the "partial liquidation" mechanism?',
+    answer: 'When a position falls below its maintenance margin, our system triggers a partial liquidation, not a full one. An automated Dutch auction sells off just enough collateral to bring the position back to a healthy state. This minimizes market impact and prevents the cascading liquidations that plague other platforms. Liquidators are incentivized by a protocol-defined fee, ensuring the system remains solvent without socializing losses.'
   },
   {
-    question: 'Can I provide liquidity to the protocol and earn fees?',
-    answer: 'Yes. Our architecture includes a dedicated liquidity pool for each synthetic asset market. By depositing collateral into these pools, you can become a liquidity provider (LP) and earn a proportional share of the trading fees generated from that market, creating a passive income stream.'
+    question: 'Can the protocol be upgraded, and what are the safeguards against malicious upgrades?',
+    answer: 'Protocol upgrades are possible but are subject to a strict, multi-stage governance process. Any proposed change must pass a token-holder vote and is then subject to a mandatory time-lock period (typically 7-14 days). During this time-lock, users have the ability to review the proposed changes and exit their positions if they disagree, providing a critical safeguard against hostile or poorly-vetted upgrades.'
   },
   {
-    question: 'How has the protocol been audited and tested?',
-    answer: 'Security is paramount. Our smart contracts have undergone rigorous, multi-phase audits from three separate top-tier security firms. Furthermore, we maintain a permanent, incentivized bug bounty program through Immunefi and have conducted extensive internal testing, including simulations of black swan market events.'
+    question: 'Beyond audits, what other security measures are in place?',
+    answer: 'Security is our highest priority. In addition to multiple top-tier audits, we maintain a substantial, ongoing bug bounty program with Immunefi to incentivize white-hat hackers. Our protocol is also fully insured against smart contract exploits through a decentralized insurance provider. Finally, we run continuous, adversarial simulations on a private testnet to identify and mitigate potential economic attack vectors before they can be exploited on mainnet.'
   },
 ];
 
@@ -34,7 +34,7 @@ export default function FAQ() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Technical & Economic Inquiries
+            Protocol Mechanics & Security
           </h2>
         </div>
         <div className="max-w-4xl mx-auto">

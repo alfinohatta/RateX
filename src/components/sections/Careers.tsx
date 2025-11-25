@@ -4,19 +4,24 @@ import { ArrowRight } from 'lucide-react';
 
 const jobOpenings = [
     {
-        title: 'Protocol Security Researcher',
-        location: 'Remote (Global, CET/EST Preferred)',
-        description: 'Act as an adversarial thinker to identify potential economic exploits and security vulnerabilities within our smart contracts and protocol design. You will conduct formal verification, fuzzing, and code reviews.'
+        title: 'Lead Protocol Engineer (Solidity/Rust)',
+        location: 'Remote (Global, High Overlap with CET/EST)',
+        description: 'Drive the core development of the RateX 3D protocol. You will be responsible for designing and implementing mission-critical smart contracts, optimizing gas efficiency, and architecting future protocol upgrades. Deep expertise in EVM internals and DeFi security is required.'
     },
     {
-        title: 'Senior DevOps & Infrastructure Engineer',
+        title: 'Formal Verification Specialist',
         location: 'Remote (Global)',
-        description: 'Design and manage our highly available, resilient infrastructure. You will be responsible for our validator nodes, oracle data pipelines, and internal monitoring systems, ensuring 100% uptime for our core services.'
+        description: 'Apply rigorous mathematical methods to prove the correctness of our smart contracts. You will use tools like Coq, Isabelle/HOL, or Lean to formally model protocol behavior and guarantee the absence of critical vulnerabilities and economic exploits. A PhD or equivalent research experience in formal methods is highly preferred.'
     },
     {
-        title: 'Quantitative Financial Analyst (DeFi)',
+        title: 'Quantitative Risk Analyst (DeFi)',
         location: 'Remote (Global)',
-        description: 'Model and analyze the economic incentives of the RateX 3D protocol. You will research new financial primitives, develop risk management frameworks, and publish in-depth analyses for our community.'
+        description: 'Develop and maintain sophisticated risk models for our dynamic collateralization and liquidation systems. You will conduct stochastic simulations, analyze market volatility data, and publish research that informs protocol-level risk parameter adjustments. A strong background in financial engineering and data science is essential.'
+    },
+    {
+        title: 'Senior Site Reliability Engineer (SRE)',
+        location: 'Remote (Global)',
+        description: 'Ensure the absolute reliability and performance of our off-chain infrastructure, including oracle data feeds, validator nodes, and API endpoints. You will build and maintain our automated monitoring, alerting, and incident response systems, aiming for zero-downtime service delivery.'
     }
 ];
 
@@ -26,15 +31,15 @@ export default function Careers() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Join the Core Protocol Team
+            Build at the Bleeding Edge of Finance
           </h2>
            <div className="mt-4 text-lg text-muted-foreground">
             <p>
-              We are a distributed, world-class team of engineers, researchers, and financial experts dedicated to building the future of decentralized derivatives. We seek individuals with a deep passion for DeFi, a rigorous approach to problem-solving, and an unwavering commitment to quality.
+              We are a globally distributed collective of elite engineers, cryptographers, and financial modelers dedicated to constructing the world's most secure and efficient financial infrastructure. We seek individuals with an obsessive focus on quality, a profound understanding of decentralized systems, and the intellectual drive to solve problems that have no precedent.
             </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {jobOpenings.map((job, index) => (
                 <Card key={index} className="flex flex-col shadow-lg hover:shadow-xl transition-shadow">
                     <CardHeader>
@@ -46,7 +51,7 @@ export default function Careers() {
                     </CardContent>
                     <CardFooter>
                         <Button variant="outline" className="w-full">
-                            Apply Now <ArrowRight className="ml-2 h-4 w-4" />
+                            Submit Secure Application <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>
                     </CardFooter>
                 </Card>

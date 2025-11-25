@@ -2,16 +2,16 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const collectionItems = [
   {
-    title: 'Global Macro Basket',
-    description: 'Go long on the US dollar while shorting emerging market currencies. This synthetic basket allows you to execute sophisticated forex strategies entirely on-chain, providing a powerful tool for hedging against geopolitical volatility or speculating on global economic shifts.'
+    title: 'Volatility Arbitrage Instrument (sVOL)',
+    description: 'Gain exposure to the implied volatility of the ETH/BTC pair. This synthetic instrument allows traders to take a long or short position on market volatility itself, priced through a proprietary on-chain options pricing model. It serves as a sophisticated tool for hedging against market turbulence or speculating on future price swings.'
   },
   {
-    title: 'Real-Time Inflation Hedge',
-    description: 'Gain exposure to a synthetic asset that tracks a basket of inflation-linked commodities and assets. This collection is dynamically rebalanced based on on-chain oracle data, offering a novel and responsive way to protect your portfolio\'s purchasing power against inflation.'
+    title: 'Dynamic Staking Yield Bond (sDYB)',
+    description: 'A synthetic asset that tracks the weighted average staking yield across multiple Proof-of-Stake networks. This instrument tokenizes future yield, allowing you to speculate on the future profitability of staking or hedge your own staking operation\'s revenue. The yield rate is updated in real-time via a decentralized oracle network.'
   },
   {
-    title: 'Yield-Bearing Index Fund',
-    description: 'Invest in a synthetic index that not only tracks the top DeFi blue-chip assets but also automatically stakes them in audited, high-yield protocols. This instrument combines capital appreciation with passive income generation, creating a powerful, single-token DeFi strategy.'
+    title: 'Decentralized Credit Default Swap (sCDS)',
+    description: 'An on-chain instrument that allows users to hedge against the risk of a specific DeFi protocol failing or experiencing a critical exploit. This synthetic acts as a form of insurance, paying out if a pre-defined credit event occurs, providing a new layer of risk management for serious DeFi investors and integrators.'
   }
 ]
 
@@ -21,10 +21,10 @@ export default function Collections() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Next-Generation Synthetic Instruments
+            Programmable Financial Primitives
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Move beyond conventional assets. Our curated collections are complex financial instruments simplified into a single, tradable token. These baskets allow you to express a nuanced market view, gain diversified exposure, or execute intricate hedges with unparalleled ease and capital efficiency.</p>
+            <p>We provide access to financial instruments previously confined to the vaults of institutional trading desks. Our synthetic collections are not just assets; they are fully programmable financial primitives. They enable the creation of complex, automated strategies, sophisticated hedging mechanisms, and novel forms of market exposure, all with the unprecedented transparency and efficiency of DeFi.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

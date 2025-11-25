@@ -11,19 +11,19 @@ export default function Hero() {
 
       <div className="relative z-10 container mx-auto px-4 text-center">
         <h1 className="text-4xl font-extrabold tracking-tight md:text-6xl lg:text-7xl drop-shadow-md">
-          Trade the Unseen. Master the Yield.
+          Leveraged Synthetics. Zero Counterparty Risk.
         </h1>
         <div className="mt-6 max-w-3xl mx-auto text-lg text-primary-foreground/90 md:text-xl">
           <p>
-            Welcome to RateX 3D, where capital efficiency meets limitless opportunity. Our protocol empowers you to trade synthetic assets with up to 20x leverage, backed by a non-custodial, audited, and mathematically rigorous system. Forge sophisticated strategies, hedge complex portfolios, and unlock yield potentials previously unimaginable in DeFi.
+            RateX 3D is a decentralized, non-custodial protocol for trading leveraged synthetic assets. Our system eliminates counterparty risk through a mathematically rigorous and fully-audited smart contract architecture, offering up to 20x leverage with dynamic collateralization. Execute complex trading strategies with unmatched capital efficiency and absolute certainty of execution.
           </p>
         </div>
         <div className="mt-8 flex justify-center gap-4">
           <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
-            Enter the Exchange <ArrowRight className="ml-2 h-5 w-5" />
+            Launch Trading Terminal <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
           <Button size="lg" variant="outline" className="bg-transparent border-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground">
-            Read Whitepaper
+            Read the Whitepaper
           </Button>
         </div>
       </div>
