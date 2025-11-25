@@ -7,24 +7,24 @@ import {
 
 const faqItems = [
   {
-    question: 'What are synthetic assets and why are they useful?',
-    answer: 'Synthetic assets are on-chain derivatives that track the price of any real-world or digital asset. They give you price exposure without needing to own the underlying asset, enabling unique use cases like trading foreign exchange on-chain or shorting assets that are not natively available.'
+    question: 'How are the prices for synthetic assets determined?',
+    answer: 'Our synthetic asset prices are anchored to high-fidelity, tamper-resistant price feeds from multiple leading oracle providers. We use a time-weighted average price (TWAP) model to protect against short-term oracle manipulation and flash loan attacks, ensuring the protocol reflects fair market value.'
   },
   {
-    question: 'How is the leverage on RateX 3D collateralized?',
-    answer: 'All positions on RateX are over-collateralized to ensure solvency of the protocol. We use a dynamic collateralization ratio that adjusts based on the volatility of the underlying asset and the leverage selected, which is a key part of our risk management system.'
+    question: 'What is a "dynamic collateralization ratio" and why does it matter?',
+    answer: 'Unlike platforms that use a static collateral ratio, RateX 3D employs a dynamic system that algorithmically adjusts the required collateral based on the real-time volatility of the underlying asset. This means higher collateral during market turbulence and lower collateral in stable conditions, maximizing capital efficiency without sacrificing security.'
   },
   {
-    question: 'What are the fees for trading on the platform?',
-    answer: 'We charge a small, transparent fee on each trade to maintain the platform and fund future development. The fee structure is clearly outlined in our documentation. There are no deposit or withdrawal fees.'
+    question: 'What happens during a liquidation event? Are there penalties?',
+    answer: 'If a position becomes undercollateralized, our automated liquidation engine sells just enough collateral to bring the position back to a healthy ratio. Liquidators are incentivized by a small fee, which is taken from the position\'s collateral. This fee is the only penalty; there are no platform-wide socialized losses.'
   },
   {
-    question: 'Can I lose more than my initial deposit?',
-    answer: 'No. Thanks to our robust liquidation engine, your maximum potential loss is capped at the collateral you deposit for a position. You will never be in debt to the protocol.'
+    question: 'Can I provide liquidity to the protocol and earn fees?',
+    answer: 'Yes. Our architecture includes a dedicated liquidity pool for each synthetic asset market. By depositing collateral into these pools, you can become a liquidity provider (LP) and earn a proportional share of the trading fees generated from that market, creating a passive income stream.'
   },
   {
-    question: 'How does RateX 3D ensure the security of user funds?',
-    answer: 'Security is our absolute priority. Our smart contracts are non-custodial, meaning you always retain control of your funds. The contracts have undergone multiple independent security audits from top-tier firms in the industry. Audit reports are publicly available.'
+    question: 'How has the protocol been audited and tested?',
+    answer: 'Security is paramount. Our smart contracts have undergone rigorous, multi-phase audits from three separate top-tier security firms. Furthermore, we maintain a permanent, incentivized bug bounty program through Immunefi and have conducted extensive internal testing, including simulations of black swan market events.'
   },
 ];
 
@@ -34,7 +34,7 @@ export default function FAQ() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Your Questions, Answered
+            Technical & Economic Inquiries
           </h2>
         </div>
         <div className="max-w-4xl mx-auto">

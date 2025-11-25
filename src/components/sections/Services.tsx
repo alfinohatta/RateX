@@ -6,10 +6,10 @@ export default function Services() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            A New Paradigm of Trading Services
+            An Arsenal for the Modern Trader
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Our platform offers a comprehensive suite of services designed to empower your trading journey. We provide the tools for sophisticated strategies, deep market insights, and robust risk management, all within a decentralized framework. Explore our flagship simulator to begin.</p>
+            <p>Our protocol offers a meticulously crafted suite of services designed to give you a competitive edge. From our risk-free Trading Simulator that allows you to test-drive complex strategies, to our advanced analytics and yield optimization tools, every feature is built to enhance your decision-making and maximize your capital's potential. We provide the institutional-grade tools; you command the strategy.</p>
           </div>
         </div>
 

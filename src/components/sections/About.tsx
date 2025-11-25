@@ -5,14 +5,14 @@ export default function About() {
         <div className="grid md:grid-cols-1 gap-12 items-center">
           <div className="space-y-6 text-center">
             <h2 className="text-3xl font-bold tracking-tight text-primary">
-              Pioneering the Future of Decentralized Trading
+              Forged in Code, Secured by Math
             </h2>
             <div className="text-lg text-muted-foreground max-w-4xl mx-auto space-y-4">
                <p>
-                At RateX 3D, we are driven by a singular mission: to democratize access to advanced financial instruments. We believe that every trader, from the curious novice to the seasoned professional, deserves the opportunity to participate in high-yield strategies that were once the exclusive domain of institutional players.
+                RateX 3D is not merely a platform; it's a protocol born from first principles. Our team—a collective of quantitative analysts, security-obsessed engineers, and DeFi veterans—set out to solve the core challenges of on-chain derivatives: capital inefficiency, fragmentation, and user risk. We engineered a novel synthetic asset engine that provides deep liquidity and minimizes slippage, all while ensuring your collateral is secure and your potential losses are strictly limited to your initial deposit.
               </p>
               <p>
-                Founded by a team of DeFi natives and financial engineering experts, RateX 3D was born from the need for a more capital-efficient and flexible trading environment. Our platform is built on the principles of decentralization, security, and transparency, ensuring that you are always in complete control of your assets. We are relentlessly innovating to push the boundaries of what's possible in the synthetic assets space.
+                Our philosophy is rooted in radical transparency and user empowerment. Every line of code is open-source, every mechanism is detailed in our whitepaper, and every position is managed by immutable smart contracts. We are committed to building a foundational piece of DeFi infrastructure that is not only powerful but also resilient, censorship-resistant, and governed by its community of users. Join us in building a truly open financial future.
               </p>
             </div>
           </div>

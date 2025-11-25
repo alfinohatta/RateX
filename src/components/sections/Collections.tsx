@@ -2,16 +2,16 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const collectionItems = [
   {
-    title: 'Global Indices Synthetics',
-    description: 'Gain leveraged exposure to the world\'s leading financial indices. Trade on the performance of markets like the S&P 500 or NASDAQ 100 without the complexity of traditional brokerage accounts. Perfect for hedging or macroeconomic speculation.'
+    title: 'Global Macro Basket',
+    description: 'Go long on the US dollar while shorting emerging market currencies. This synthetic basket allows you to execute sophisticated forex strategies entirely on-chain, providing a powerful tool for hedging against geopolitical volatility or speculating on global economic shifts.'
   },
   {
-    title: 'Decentralized Blue Chips',
-    description: 'Speculate on the stalwarts of the DeFi ecosystem. This collection includes synthetic assets tracking the value of top-tier projects, offering a capital-efficient way to invest in the foundation of decentralized finance.'
+    title: 'Real-Time Inflation Hedge',
+    description: 'Gain exposure to a synthetic asset that tracks a basket of inflation-linked commodities and assets. This collection is dynamically rebalanced based on on-chain oracle data, offering a novel and responsive way to protect your portfolio\'s purchasing power against inflation.'
   },
   {
-    title: 'Emerging Tech & AI Basket',
-    description: 'Get in on the ground floor of innovation. This synthetic asset tracks a curated basket of promising tokens from the artificial intelligence and emerging technology sectors, offering diversified exposure to the next wave of digital disruption.'
+    title: 'Yield-Bearing Index Fund',
+    description: 'Invest in a synthetic index that not only tracks the top DeFi blue-chip assets but also automatically stakes them in audited, high-yield protocols. This instrument combines capital appreciation with passive income generation, creating a powerful, single-token DeFi strategy.'
   }
 ]
 
@@ -21,10 +21,10 @@ export default function Collections() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Curated Synthetic Asset Collections
+            Next-Generation Synthetic Instruments
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Go beyond single assets with our expertly curated synthetic collections. These instruments offer diversified, leveraged exposure to entire market sectors, enabling you to execute complex strategies with a single trade.</p>
+            <p>Move beyond conventional assets. Our curated collections are complex financial instruments simplified into a single, tradable token. These baskets allow you to express a nuanced market view, gain diversified exposure, or execute intricate hedges with unparalleled ease and capital efficiency.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

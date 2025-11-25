@@ -1,8 +1,9 @@
 const partnerLogos = [
-  { id: 'partner-logo-1', name: 'OracleNet' },
-  { id: 'partner-logo-2', name: 'ChainSecure' },
-  { id: 'partner-logo-3', name: 'DeFi Labs' },
-  { id: 'partner-logo-4', name: 'Vertex Ventures' },
+  { id: 'partner-logo-1', name: 'Quantum Oracle Solutions' },
+  { id: 'partner-logo-2', name: 'Aegis Security Audits' },
+  { id: 'partner-logo-3', name: 'Infinita Capital' },
+  { id: 'partner-logo-4', name: 'Etherflow Analytics' },
+  { id: 'partner-logo-5', name: 'Node Guardians Inc.' },
 ];
 
 export default function Partners() {
@@ -11,10 +12,10 @@ export default function Partners() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Our Ecosystem Partners
+            The Pillars of Our Ecosystem
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Building the future of finance is a collaborative effort. We are proud to work with leading oracle providers, security auditors, and venture funds who share our vision for a more open and efficient financial system.</p>
+            <p>A resilient protocol cannot be built in a silo. We collaborate with the industry's most trusted names in oracle services, smart contract auditing, venture capital, and on-chain data analytics to ensure the integrity, security, and performance of RateX 3D.</p>
           </div>
         </div>
         <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">

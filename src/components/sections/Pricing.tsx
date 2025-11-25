@@ -4,23 +4,23 @@ import { Check } from 'lucide-react';
 
 const pricingTiers = [
   {
-    name: 'Explorer',
-    price: '$0',
-    description: 'Perfect for newcomers ready to explore the world of synthetic assets.',
-    features: ['Up to 5x Leverage', 'Access to All Collections', 'Basic Trading Analytics', 'Community Support'],
+    name: 'Genesis',
+    price: 'Free',
+    description: 'For every trader starting their journey into leveraged synthetics.',
+    features: ['Up to 5x Leverage', 'Access to All Core Collections', 'Standard Trading Analytics', 'Discord Community Support'],
   },
   {
-    name: 'Professional',
-    price: '$49',
-    description: 'For active traders demanding advanced tools and higher limits.',
-    features: ['Up to 15x Leverage', 'Advanced Real-time Analytics', 'Yield Optimization Engine', 'Priority Email Support'],
+    name: 'Velocity',
+    price: '$79',
+    description: 'For the high-frequency trader who needs superior tools and deeper insights.',
+    features: ['Up to 20x Leverage', 'Real-time Market Data Streams', 'Advanced Yield Optimization Engine', 'Priority Support via Intercom'],
     isPopular: true,
   },
   {
-    name: 'Institutional',
-    price: 'Custom',
-    description: 'Bespoke solutions for hedge funds, trading firms, and DAOs.',
-    features: ['Up to 20x Leverage', 'Full API Access & Integration', 'Dedicated Account Manager', 'Custom Strategy Backtesting'],
+    name: 'Apex',
+    price: 'Bespoke',
+    description: 'Tailored solutions for institutions, funds, and professional trading desks.',
+    features: ['Negotiable Leverage Caps', 'Dedicated API & WebSocket Endpoints', 'On-chain Strategy Backtesting Environment', '24/7 Dedicated Technical Liaison'],
   },
 ];
 
@@ -30,10 +30,10 @@ export default function Pricing() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Transparent and Flexible Pricing
+            Access Tiers for Every Strategy
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Our pricing is designed to scale with your needs. Start for free and unlock more powerful features as you grow. No hidden fees, no complex calculations—just straightforward value.</p>
+            <p>Our model is designed to provide value at every level. Whether you're making your first leveraged trade or deploying complex automated strategies, there's a tier built for you. We focus on transparent, value-based pricing without surprises.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -47,7 +47,7 @@ export default function Pricing() {
               <CardContent className="flex-1">
                 <div className="text-center mb-6">
                   <span className="text-4xl font-bold">{tier.price}</span>
-                  {tier.name === 'Professional' && <span className="text-muted-foreground">/month</span>}
+                  {tier.name === 'Velocity' && <span className="text-muted-foreground">/month</span>}
                 </div>
                 <ul className="space-y-3">
                   {tier.features.map((feature) => (
@@ -60,7 +60,7 @@ export default function Pricing() {
               </CardContent>
               <CardFooter>
                 <Button className="w-full" variant={tier.isPopular ? 'default' : 'outline'}>
-                  {tier.name === 'Institutional' ? 'Contact Sales' : 'Get Started'}
+                  {tier.name === 'Apex' ? 'Contact Institutional Sales' : 'Begin Trading'}
                 </Button>
               </CardFooter>
             </Card>

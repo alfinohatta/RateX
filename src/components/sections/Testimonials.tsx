@@ -3,22 +3,22 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    name: 'Alex Johnson',
-    title: 'Quantitative DeFi Trader',
+    name: 'Dr. Evelyn Reed',
+    title: 'Founder, Quant-Chain Capital',
     avatarId: 'testimonial-avatar-1',
-    quote: 'The API access on the institutional plan is a game-changer. I\'ve integrated RateX 3D into my automated strategies, and the capital efficiency is simply unmatched in the market.',
+    quote: 'The WebSocket API provided by RateX 3D is best-in-class. Low-latency, reliable data streams are essential for our algorithmic strategies. Their infrastructure has become a core dependency for our on-chain market-making operations.',
   },
   {
-    name: 'Samantha Lee',
-    title: 'Crypto Community Influencer',
+    name: 'Javier "Santi" Santos',
+    title: 'DeFi Power User & Educator',
     avatarId: 'testimonial-avatar-2',
-    quote: 'I was hesitant about leverage, but the trading simulator and clear documentation gave me the confidence to start. It\'s a powerful platform with incredible potential for growth.',
+    quote: 'I teach my community to manage risk intelligently. The isolated collateral and predictable liquidation model on RateX 3D make it an excellent tool for demonstrating advanced hedging techniques without exposing users to catastrophic losses. It\'s power with safety rails.',
   },
   {
-    name: 'Michael Chen',
-    title: 'Head of a DAO Treasury',
+    name: 'Kenji Tanaka',
+    title: 'Lead Strategist, Nexus Treasury',
     avatarId: 'testimonial-avatar-3',
-    quote: 'We use RateX 3D to hedge our treasury assets and generate alpha. The platform\'s security and decentralized nature are critical for our operations. It\'s an indispensable tool for us.',
+    quote: 'As a DAO, our primary concern is security and decentralization. RateX 3D\'s non-custodial nature and extensive audit history were non-negotiable for us. We now use it to hedge our multi-million dollar stablecoin exposure against de-pegging events.',
   },
 ];
 
@@ -28,10 +28,10 @@ export default function Testimonials() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Trusted by the Innovators of DeFi
+            From the Pioneers at the Forefront
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>From individual traders to large decentralized organizations, our users rely on RateX 3D for its power, security, and flexibility. Here’s what they have to say.</p>
+            <p>Our protocol is battle-tested by the most demanding users in decentralized finance—from quantitative hedge funds to the treasuries of leading DAOs. Hear why they choose RateX 3D to execute their most critical strategies.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -41,7 +41,7 @@ export default function Testimonials() {
                 <p className="text-muted-foreground italic">"{testimonial.quote}"</p>
                 <div className="flex items-center mt-6">
                   <Avatar className="h-12 w-12">
-                    <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                    <AvatarFallback>{testimonial.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
                   </Avatar>
                   <div className="ml-4">
                     <p className="font-semibold">{testimonial.name}</p>

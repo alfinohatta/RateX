@@ -4,19 +4,19 @@ import { ArrowRight } from 'lucide-react';
 
 const jobOpenings = [
     {
-        title: 'Senior Smart Contract Engineer (Solidity)',
-        location: 'Remote (Global)',
-        description: 'Design, implement, and test robust and secure smart contracts that power the core of our protocol. Deep expertise in Solidity, gas optimization, and DeFi security is required.'
+        title: 'Protocol Security Researcher',
+        location: 'Remote (Global, CET/EST Preferred)',
+        description: 'Act as an adversarial thinker to identify potential economic exploits and security vulnerabilities within our smart contracts and protocol design. You will conduct formal verification, fuzzing, and code reviews.'
     },
     {
-        title: 'Frontend Engineer (Next.js & Ethers.js)',
-        location: 'Remote (Americas/Europe)',
-        description: 'Build and maintain our user-facing trading application. You will be responsible for creating a beautiful, intuitive, and highly performant interface that interacts with our smart contracts.'
+        title: 'Senior DevOps & Infrastructure Engineer',
+        location: 'Remote (Global)',
+        description: 'Design and manage our highly available, resilient infrastructure. You will be responsible for our validator nodes, oracle data pipelines, and internal monitoring systems, ensuring 100% uptime for our core services.'
     },
     {
-        title: 'Protocol Research Analyst',
+        title: 'Quantitative Financial Analyst (DeFi)',
         location: 'Remote (Global)',
-        description: 'Analyze market trends, research new financial primitives, and help shape the future of the RateX 3D protocol. Strong background in finance and DeFi is essential.'
+        description: 'Model and analyze the economic incentives of the RateX 3D protocol. You will research new financial primitives, develop risk management frameworks, and publish in-depth analyses for our community.'
     }
 ];
 
@@ -26,11 +26,11 @@ export default function Careers() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Build the Future of Finance With Us
+            Join the Core Protocol Team
           </h2>
            <div className="mt-4 text-lg text-muted-foreground">
             <p>
-              We are a small, dedicated team of builders passionate about creating a more open and equitable financial system. If you are a self-starter who thrives on solving complex problems, we want to hear from you.
+              We are a distributed, world-class team of engineers, researchers, and financial experts dedicated to building the future of decentralized derivatives. We seek individuals with a deep passion for DeFi, a rigorous approach to problem-solving, and an unwavering commitment to quality.
             </p>
           </div>
         </div>
@@ -46,7 +46,7 @@ export default function Careers() {
                     </CardContent>
                     <CardFooter>
                         <Button variant="outline" className="w-full">
-                            View Opening <ArrowRight className="ml-2 h-4 w-4" />
+                            Apply Now <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>
                     </CardFooter>
                 </Card>
