@@ -150,10 +150,10 @@ export default function TradingSimulator() {
           </div>
 
           <div className="grid grid-cols-2 gap-4">
-            <Button onClick={() => handleTrade('long')} className="bg-green-600 hover:bg-green-700">
+            <Button onClick={() => handleTrade('long')} className="bg-green-500 hover:bg-green-600 text-white">
               <TrendingUp className="mr-2 h-4 w-4" /> Long
             </Button>
-            <Button onClick={() => handleTrade('short')} className="bg-red-600 hover:bg-red-700">
+            <Button onClick={() => handleTrade('short')} className="bg-red-500 hover:bg-red-600 text-white">
               <TrendingDown className="mr-2 h-4 w-4" /> Short
             </Button>
           </div>
@@ -166,16 +166,16 @@ export default function TradingSimulator() {
         </div>
         <div className="text-sm">
           <p className="font-semibold text-foreground">Potential Profit (15% move)</p>
-          <p className="text-lg font-bold text-green-600">+${potentialProfit}</p>
+          <p className="text-lg font-bold text-green-500">+${potentialProfit}</p>
         </div>
         <div className="text-sm">
           <p className="font-semibold text-foreground">Potential Loss (10% move)</p>
-          <p className="text-lg font-bold text-red-600">-${potentialLoss}</p>
+          <p className="text-lg font-bold text-red-500">-${potentialLoss}</p>
         </div>
         {position && (
           <div className="text-sm">
             <p className="font-semibold text-foreground">Current Position</p>
-            <p className={`text-lg font-bold ${position === 'long' ? 'text-green-600' : 'text-red-600'}`}>
+            <p className={`text-lg font-bold ${position === 'long' ? 'text-green-500' : 'text-red-500'}`}>
               {position.toUpperCase()}
             </p>
           </div>
