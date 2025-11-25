@@ -7,24 +7,24 @@ import {
 
 const faqItems = [
   {
-    question: 'How does RateX 3D prevent oracle manipulation and front-running?',
-    answer: 'We employ a multi-faceted defense strategy. Price feeds are aggregated from multiple independent oracle networks and cross-referenced with on-chain TWAP (Time-Weighted Average Price) oracles from decentralized exchanges. Furthermore, our protocol integrates a commit-reveal scheme for trade execution, which makes it prohibitively expensive for miners or validators to front-run user transactions.'
+    question: 'How does the protocol defend against Oracle Manipulation and MEV-based front-running?',
+    answer: 'Our defense is multi-layered. First, we ingest price data from multiple, cryptographically signed off-chain sources and aggregate them using a weighted median algorithm. This feed is then cross-referenced against a Time-Weighted Average Price (TWAP) from high-liquidity on-chain pools. For trade execution, we implement a commit-reveal scheme combined with batch auctions. This makes it economically non-viable for validators or MEV searchers to front-run or sandwich transactions, as the final execution price is not known at the time of transaction submission.'
   },
   {
-    question: 'What differentiates your "dynamic collateralization" from standard models?',
-    answer: 'Unlike static collateral ratios (e.g., a fixed 150%), our system uses a dynamic model that algorithmically adjusts the required collateral in real-time based on the observed volatility of the underlying asset. This is calculated using a GARCH (Generalized Autoregressive Conditional Heteroskedasticity) model, allowing for maximum capital efficiency during low-volatility periods while automatically increasing security during market turbulence.'
+    question: 'What is the mathematical basis for "dynamic collateralization" versus static ratios?',
+    answer: 'Static collateral ratios are capital-inefficient and slow to react to changing market regimes. Our system employs a GARCH(1,1) model (Generalized Autoregressive Conditional Heteroskedasticity) that algorithmically re-calibrates margin requirements every block based on the observed volatility of the collateral asset. This allows the protocol to offer maximum leverage during periods of low volatility while automatically and preemptively increasing collateral requirements during market turbulence, thus maintaining solvency without manual intervention.'
   },
   {
-    question: 'Explain the liquidation process. What is the "partial liquidation" mechanism?',
-    answer: 'When a position falls below its maintenance margin, our system triggers a partial liquidation, not a full one. An automated Dutch auction sells off just enough collateral to bring the position back to a healthy state. This minimizes market impact and prevents the cascading liquidations that plague other platforms. Liquidators are incentivized by a protocol-defined fee, ensuring the system remains solvent without socializing losses.'
+    question: 'Explain the "Partial Liquidation Cascade Breaker." How does it prevent systemic risk?',
+    answer: 'When a position becomes under-collateralized, our protocol does not trigger a full liquidation, which can create destructive price cascades. Instead, a "Partial Dutch Auction" is initiated, selling only the precise amount of collateral required to return the position to a healthy margin. This process minimizes market impact. Furthermore, our system implements a "circuit breaker" that throttles the total value of liquidations that can occur in a single block, preventing the kind of cascading events that have destabilized other DeFi lending and derivatives platforms.'
   },
   {
-    question: 'Can the protocol be upgraded, and what are the safeguards against malicious upgrades?',
-    answer: 'Protocol upgrades are possible but are subject to a strict, multi-stage governance process. Any proposed change must pass a token-holder vote and is then subject to a mandatory time-lock period (typically 7-14 days). During this time-lock, users have the ability to review the proposed changes and exit their positions if they disagree, providing a critical safeguard against hostile or poorly-vetted upgrades.'
+    question: 'What are the technical safeguards against malicious governance takeovers?',
+    answer: 'Protocol upgrades are governed by a strict, multi-stage process that is enforced by immutable smart contracts. A proposal must first pass a super-majority on-chain vote by token holders. If passed, the proposed code change is deployed to a "caged" environment where it can be publicly audited, but its execution is paused by a mandatory, non-negotiable time-lock (typically 14 days). This provides a critical window for the community to scrutinize the upgrade and for users to exit the system if they detect malicious intent, providing a powerful defense against hostile governance.'
   },
   {
-    question: 'Beyond audits, what other security measures are in place?',
-    answer: 'Security is our highest priority. In addition to multiple top-tier audits, we maintain a substantial, ongoing bug bounty program with Immunefi to incentivize white-hat hackers. Our protocol is also fully insured against smart contract exploits through a decentralized insurance provider. Finally, we run continuous, adversarial simulations on a private testnet to identify and mitigate potential economic attack vectors before they can be exploited on mainnet.'
+    question: 'Beyond formal verification and audits, what is your approach to ongoing security?',
+    answer: 'Our security posture is continuous and adversarial. We maintain one of the industry\'s largest, permanent bug bounty programs through Immunefi, incentivizing continuous scrutiny from elite white-hat hackers. The protocol is also fully insured against smart contract failure and economic exploits by a consortium of decentralized insurance providers. Most critically, we run a "shadow mainnet"—a persistent, mirrored testnet where we deploy continuous, automated adversarial simulations designed to discover and exploit potential economic vulnerabilities before they ever reach production.'
   },
 ];
 
@@ -34,7 +34,7 @@ export default function FAQ() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Protocol Mechanics & Security
+            Protocol Architecture & Risk Management Systems
           </h2>
         </div>
         <div className="max-w-4xl mx-auto">

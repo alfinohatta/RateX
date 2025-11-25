@@ -6,22 +6,22 @@ const jobOpenings = [
     {
         title: 'Lead Protocol Engineer (Solidity/Rust)',
         location: 'Remote (Global, High Overlap with CET/EST)',
-        description: 'Drive the core development of the RateX 3D protocol. You will be responsible for designing and implementing mission-critical smart contracts, optimizing gas efficiency, and architecting future protocol upgrades. Deep expertise in EVM internals and DeFi security is required.'
+        description: 'Architect and implement the core logic of the RateX 3D protocol. You will spearhead the development of our next-generation execution engine, optimize gas consumption through advanced assembly-level techniques, and design secure, upgradeable contract architectures. Requires authoritative expertise in EVM internals, cryptographic primitives, and demonstrated experience shipping mission-critical DeFi protocols.'
     },
     {
-        title: 'Formal Verification Specialist',
+        title: 'Formal Verification Engineer (Isabelle/HOL, Coq)',
         location: 'Remote (Global)',
-        description: 'Apply rigorous mathematical methods to prove the correctness of our smart contracts. You will use tools like Coq, Isabelle/HOL, or Lean to formally model protocol behavior and guarantee the absence of critical vulnerabilities and economic exploits. A PhD or equivalent research experience in formal methods is highly preferred.'
+        description: 'Apply the highest standards of mathematical rigor to prove the correctness and security of our smart contract system. You will be responsible for creating formal models of the protocol, specifying critical invariants, and using automated theorem provers to guarantee the absence of logical, economic, and implementation-level bugs. A PhD in formal methods or equivalent industry experience is mandatory.'
     },
     {
-        title: 'Quantitative Risk Analyst (DeFi)',
+        title: 'Quantitative Analyst (Market Microstructure & Risk)',
         location: 'Remote (Global)',
-        description: 'Develop and maintain sophisticated risk models for our dynamic collateralization and liquidation systems. You will conduct stochastic simulations, analyze market volatility data, and publish research that informs protocol-level risk parameter adjustments. A strong background in financial engineering and data science is essential.'
+        description: 'Develop and continuously refine the sophisticated risk models that govern our dynamic collateralization, liquidation, and fee mechanisms. You will leverage advanced statistical methods (e.g., GARCH, stochastic calculus) to model asset volatility, simulate market behavior under stress, and author research that directly informs protocol risk parameterization via on-chain governance.'
     },
     {
-        title: 'Senior Site Reliability Engineer (SRE)',
+        title: 'Zero-Knowledge Cryptography Researcher',
         location: 'Remote (Global)',
-        description: 'Ensure the absolute reliability and performance of our off-chain infrastructure, including oracle data feeds, validator nodes, and API endpoints. You will build and maintain our automated monitoring, alerting, and incident response systems, aiming for zero-downtime service delivery.'
+        description: 'Lead research and development into applying cutting-edge zero-knowledge proof systems (e.g., STARKs, SNARKs) to enhance protocol privacy and scalability. You will explore novel cryptographic schemes for private order books, shielded positions, and other privacy-preserving features. A track record of published research in top-tier cryptography venues is strongly preferred.'
     }
 ];
 
@@ -31,11 +31,11 @@ export default function Careers() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Build at the Bleeding Edge of Finance
+            Solve Problems at the Frontier of Computer Science & Finance
           </h2>
            <div className="mt-4 text-lg text-muted-foreground">
             <p>
-              We are a globally distributed collective of elite engineers, cryptographers, and financial modelers dedicated to constructing the world's most secure and efficient financial infrastructure. We seek individuals with an obsessive focus on quality, a profound understanding of decentralized systems, and the intellectual drive to solve problems that have no precedent.
+              We are not a typical company. We are a globally distributed research collective tackling problems that have no established solutions. We operate at the intersection of cryptography, distributed systems, and quantitative finance. We seek individuals with a demonstrated history of intellectual rigor, a profound commitment to open-source development, and the drive to build financial systems that are provably secure and universally accessible.
             </p>
           </div>
         </div>
@@ -51,7 +51,7 @@ export default function Careers() {
                     </CardContent>
                     <CardFooter>
                         <Button variant="outline" className="w-full">
-                            Submit Secure Application <ArrowRight className="ml-2 h-4 w-4" />
+                            Submit Encrypted Application <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>
                     </CardFooter>
                 </Card>

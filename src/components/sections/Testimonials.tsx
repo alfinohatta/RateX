@@ -6,19 +6,25 @@ const testimonials = [
     name: 'Alexei Volkov',
     title: 'Head of DeFi, Hyperion Quantitative',
     avatarId: 'testimonial-avatar-1',
-    quote: 'The atomicity of trades and the integrity of the oracle feeds on RateX 3D are unparalleled. Their WebSocket API provides the low-latency, granular data we need to execute our most sensitive arbitrage strategies. It\'s institutional-grade infrastructure for a decentralized world.',
+    quote: 'The atomicity of trades and the integrity of the multi-source oracle feeds on RateX 3D are non-negotiable for our operations. Their WebSocket API provides the low-latency, granular market data we require to execute our most time-sensitive, cross-venue arbitrage strategies. This is institutional-grade infrastructure built for a decentralized world.',
   },
   {
     name: 'Dr. Anya Sharma',
-    title: 'Author, "The Decentralized Mandate"',
+    title: 'Formal Verification Researcher & Author',
     avatarId: 'testimonial-avatar-2',
-    quote: 'I use RateX 3D as a case study for proper protocol design. The concept of isolated collateral and partial liquidations is a significant evolution in on-chain risk management. It demonstrates how to provide leverage without introducing systemic risk—a crucial lesson for the entire space.',
+    quote: 'I reference the RateX 3D architecture in my lectures on secure protocol design. The implementation of isolated collateral pools and partial, auction-based liquidations represents a significant evolution in on-chain risk management. It\'s a masterclass in how to provide high leverage without introducing systemic, correlated risk—a crucial lesson for the entire DeFi ecosystem.',
   },
   {
     name: 'DAO Treasury Committee',
-    title: 'Nexus Protocol',
+    title: 'Nexus Protocol (NEX)',
     avatarId: 'testimonial-avatar-3',
-    quote: 'As fiduciaries of a multi-million dollar treasury, our primary mandate is capital preservation. RateX 3D\'s non-custodial architecture and exhaustive audit record made it the only acceptable venue for hedging our ETH and stablecoin holdings. The protocol\'s security posture is impeccable.',
+    quote: 'As fiduciaries managing a significant on-chain treasury, our primary mandate is capital preservation and risk mitigation. RateX 3D\'s non-custodial architecture, combined with its exhaustive formal verification and multiple independent audits, made it the only acceptable venue for executing our hedging strategies. The protocol\'s security posture is, without exaggeration, impeccable.',
+  },
+   {
+    name: 'Julian Hayes',
+    title: 'Independent Security Researcher',
+    avatarId: 'testimonial-avatar-4',
+    quote: 'I have audited dozens of protocols. The RateX 3D team\'s commitment to transparency and their proactive, adversarial approach to security is rare. Their public post-mortems on internal red-team exercises and their substantial, ongoing bug bounty program demonstrate a maturity that is severely lacking in this space. They build as if they are constantly under attack—which is the only correct way to build.',
   },
 ];
 
@@ -28,17 +34,17 @@ export default function Testimonials() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Trusted by the Architects of On-Chain Finance
+            Validated by the Pioneers of On-Chain Finance
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Our protocol is engineered for the most demanding participants in DeFi. We are battle-tested and validated by the quantitative funds, DAO treasuries, and security researchers who are actively building the future of finance. Read their unfiltered assessments of our protocol.</p>
+            <p>Our protocol is engineered to meet the exacting standards of the most demanding participants in decentralized finance. We are battle-tested and validated by the quantitative funds, DAO treasuries, and leading security researchers who are not just using DeFi, but actively building its future. Below are their unfiltered assessments of our protocol's architecture and security.</p>
           </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {testimonials.map((testimonial) => (
-            <Card key={testimonial.name} className="shadow-lg transition-shadow duration-300 hover:shadow-xl">
-              <CardContent className="pt-6">
-                <p className="text-muted-foreground italic">"{testimonial.quote}"</p>
+            <Card key={testimonial.name} className="shadow-lg transition-shadow duration-300 hover:shadow-xl flex flex-col">
+              <CardContent className="pt-6 flex-1 flex flex-col">
+                <p className="text-muted-foreground italic flex-1">"{testimonial.quote}"</p>
                 <div className="flex items-center mt-6">
                   <Avatar className="h-12 w-12">
                     <AvatarFallback>{testimonial.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>

@@ -11,11 +11,11 @@ export default function Hero() {
 
       <div className="relative z-10 container mx-auto px-4 text-center">
         <h1 className="text-4xl font-extrabold tracking-tight md:text-6xl lg:text-7xl drop-shadow-md">
-          Leveraged Synthetics. Zero Counterparty Risk.
+          Provably Secure Synthetics. Unparalleled Capital Efficiency.
         </h1>
         <div className="mt-6 max-w-3xl mx-auto text-lg text-primary-foreground/90 md:text-xl">
           <p>
-            RateX 3D is a decentralized, non-custodial protocol for trading leveraged synthetic assets. Our system eliminates counterparty risk through a mathematically rigorous and fully-audited smart contract architecture, offering up to 20x leverage with dynamic collateralization. Execute complex trading strategies with unmatched capital efficiency and absolute certainty of execution.
+            RateX 3D is a decentralized protocol for trading leveraged synthetic assets, engineered with a level of security and mathematical rigor previously exclusive to institutional finance. Our formally verified smart contract architecture and dynamic, volatility-adjusted collateralization model allow for up to 20x leverage with zero counterparty risk. Execute sophisticated trading strategies with absolute certainty, backed by cryptographic proof.
           </p>
         </div>
         <div className="mt-8 flex justify-center gap-4">
@@ -23,7 +23,7 @@ export default function Hero() {
             Launch Trading Terminal <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
           <Button size="lg" variant="outline" className="bg-transparent border-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground">
-            Read the Whitepaper
+            Read the Formal Specification
           </Button>
         </div>
       </div>
