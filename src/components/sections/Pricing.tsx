@@ -4,23 +4,23 @@ import { Check } from 'lucide-react';
 
 const pricingTiers = [
   {
-    name: 'Starter',
+    name: 'Explorer',
     price: '$0',
-    description: 'For individuals starting with synthetic assets.',
-    features: ['Up to 5x Leverage', 'Basic Analytics', 'Community Support'],
+    description: 'Perfect for newcomers ready to explore the world of synthetic assets.',
+    features: ['Up to 5x Leverage', 'Access to All Collections', 'Basic Trading Analytics', 'Community Support'],
   },
   {
     name: 'Professional',
     price: '$49',
-    description: 'For experienced traders who need more power.',
-    features: ['Up to 10x Leverage', 'Advanced Analytics', 'Yield Optimization Tools', 'Priority Support'],
+    description: 'For active traders demanding advanced tools and higher limits.',
+    features: ['Up to 15x Leverage', 'Advanced Real-time Analytics', 'Yield Optimization Engine', 'Priority Email Support'],
     isPopular: true,
   },
   {
     name: 'Institutional',
-    price: 'Contact Us',
-    description: 'For organizations requiring institutional-grade features.',
-    features: ['Up to 20x Leverage', 'API Access', 'Dedicated Account Manager', 'Custom Integrations'],
+    price: 'Custom',
+    description: 'Bespoke solutions for hedge funds, trading firms, and DAOs.',
+    features: ['Up to 20x Leverage', 'Full API Access & Integration', 'Dedicated Account Manager', 'Custom Strategy Backtesting'],
   },
 ];
 
@@ -30,10 +30,10 @@ export default function Pricing() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Flexible Pricing
+            Transparent and Flexible Pricing
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Choose the plan that's right for you. Whether you are just getting started or are a seasoned professional, we have a plan that fits your needs.</p>
+            <p>Our pricing is designed to scale with your needs. Start for free and unlock more powerful features as you grow. No hidden fees, no complex calculations—just straightforward value.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -47,7 +47,7 @@ export default function Pricing() {
               <CardContent className="flex-1">
                 <div className="text-center mb-6">
                   <span className="text-4xl font-bold">{tier.price}</span>
-                  {tier.name !== 'Institutional' && tier.name !== 'Starter' && <span className="text-muted-foreground">/month</span>}
+                  {tier.name === 'Professional' && <span className="text-muted-foreground">/month</span>}
                 </div>
                 <ul className="space-y-3">
                   {tier.features.map((feature) => (

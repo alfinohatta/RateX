@@ -4,19 +4,19 @@ import { ArrowRight } from 'lucide-react';
 
 const jobOpenings = [
     {
-        title: 'Senior Blockchain Engineer',
-        location: 'Remote',
-        description: 'We are looking for a Senior Blockchain Engineer to help us build the future of decentralized finance. You will be responsible for designing, implementing, and maintaining our blockchain infrastructure.'
+        title: 'Senior Smart Contract Engineer (Solidity)',
+        location: 'Remote (Global)',
+        description: 'Design, implement, and test robust and secure smart contracts that power the core of our protocol. Deep expertise in Solidity, gas optimization, and DeFi security is required.'
     },
     {
-        title: 'Lead Product Designer (UX/UI)',
-        location: 'Remote',
-        description: 'We are looking for a Lead Product Designer to take charge of our user experience and interface. You will work closely with our product and engineering teams to create a world-class trading platform.'
+        title: 'Frontend Engineer (Next.js & Ethers.js)',
+        location: 'Remote (Americas/Europe)',
+        description: 'Build and maintain our user-facing trading application. You will be responsible for creating a beautiful, intuitive, and highly performant interface that interacts with our smart contracts.'
     },
     {
-        title: 'Community Manager',
-        location: 'Remote / Global',
-        description: 'We are seeking a Community Manager to engage with our growing community. You will be the face of RateX 3D, managing our social media channels, forums, and online events.'
+        title: 'Protocol Research Analyst',
+        location: 'Remote (Global)',
+        description: 'Analyze market trends, research new financial primitives, and help shape the future of the RateX 3D protocol. Strong background in finance and DeFi is essential.'
     }
 ];
 
@@ -26,11 +26,11 @@ export default function Careers() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Join Our Team
+            Build the Future of Finance With Us
           </h2>
            <div className="mt-4 text-lg text-muted-foreground">
             <p>
-              We are looking for talented individuals to join our mission to revolutionize the world of decentralized finance. If you are passionate about blockchain, trading, and innovation, we would love to hear from you.
+              We are a small, dedicated team of builders passionate about creating a more open and equitable financial system. If you are a self-starter who thrives on solving complex problems, we want to hear from you.
             </p>
           </div>
         </div>
@@ -46,7 +46,7 @@ export default function Careers() {
                     </CardContent>
                     <CardFooter>
                         <Button variant="outline" className="w-full">
-                            Apply Now <ArrowRight className="ml-2 h-4 w-4" />
+                            View Opening <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>
                     </CardFooter>
                 </Card>

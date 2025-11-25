@@ -4,21 +4,21 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 const testimonials = [
   {
     name: 'Alex Johnson',
-    title: 'DeFi Trader',
+    title: 'Quantitative DeFi Trader',
     avatarId: 'testimonial-avatar-1',
-    quote: 'RateX 3D has completely changed my trading strategy. The leveraged yield opportunities are unmatched, and the platform is incredibly intuitive.',
+    quote: 'The API access on the institutional plan is a game-changer. I\'ve integrated RateX 3D into my automated strategies, and the capital efficiency is simply unmatched in the market.',
   },
   {
     name: 'Samantha Lee',
-    title: 'Crypto Enthusiast',
+    title: 'Crypto Community Influencer',
     avatarId: 'testimonial-avatar-2',
-    quote: 'As someone new to leveraged trading, RateX made the learning curve feel seamless. The risk management tools gave me the confidence to explore new strategies.',
+    quote: 'I was hesitant about leverage, but the trading simulator and clear documentation gave me the confidence to start. It\'s a powerful platform with incredible potential for growth.',
   },
   {
     name: 'Michael Chen',
-    title: 'Yield Farmer',
+    title: 'Head of a DAO Treasury',
     avatarId: 'testimonial-avatar-3',
-    quote: 'The efficiency and security of this decentralized exchange are top-notch. I\'ve seen significant returns on my synthetic assets thanks to RateX.',
+    quote: 'We use RateX 3D to hedge our treasury assets and generate alpha. The platform\'s security and decentralized nature are critical for our operations. It\'s an indispensable tool for us.',
   },
 ];
 
@@ -28,10 +28,10 @@ export default function Testimonials() {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
-            What Our Users Say
+            Trusted by the Innovators of DeFi
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Don't just take our word for it. Here's what some of our users have to say about their experience with RateX 3D.</p>
+            <p>From individual traders to large decentralized organizations, our users rely on RateX 3D for its power, security, and flexibility. Here’s what they have to say.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
