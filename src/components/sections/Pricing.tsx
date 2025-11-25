@@ -1,6 +1,5 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
-import GeneratedContent from '@/components/shared/GeneratedContent';
 import { Check } from 'lucide-react';
 
 const pricingTiers = [
@@ -34,7 +33,7 @@ export default function Pricing() {
             Flexible Pricing
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <GeneratedContent sectionName="Pricing" />
+            <p>Choose the plan that's right for you. Whether you are just getting started or are a seasoned professional, we have a plan that fits your needs.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

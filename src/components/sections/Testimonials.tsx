@@ -1,8 +1,5 @@
-import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import GeneratedContent from '@/components/shared/GeneratedContent';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
@@ -34,19 +31,16 @@ export default function Testimonials() {
             What Our Users Say
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <GeneratedContent sectionName="Testimonials" />
+            <p>Don't just take our word for it. Here's what some of our users have to say about their experience with RateX 3D.</p>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {testimonials.map((testimonial) => {
-            const avatarImage = PlaceHolderImages.find(img => img.id === testimonial.avatarId);
-            return (
+          {testimonials.map((testimonial) => (
             <Card key={testimonial.name} className="shadow-lg transition-shadow duration-300 hover:shadow-xl">
               <CardContent className="pt-6">
                 <p className="text-muted-foreground italic">"{testimonial.quote}"</p>
                 <div className="flex items-center mt-6">
                   <Avatar className="h-12 w-12">
-                    {avatarImage && <AvatarImage src={avatarImage.imageUrl} alt={testimonial.name} data-ai-hint={avatarImage.imageHint}/>}
                     <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                   </Avatar>
                   <div className="ml-4">
@@ -56,7 +50,7 @@ export default function Testimonials() {
                 </div>
               </CardContent>
             </Card>
-          )})}
+          ))}
         </div>
       </div>
     </section>

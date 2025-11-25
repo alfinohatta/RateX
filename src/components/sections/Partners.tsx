@@ -1,12 +1,11 @@
-import Image from 'next/image';
-import GeneratedContent from '@/components/shared/GeneratedContent';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-
-const partnerLogoIds = ['partner-logo-1', 'partner-logo-2', 'partner-logo-3', 'partner-logo-4'];
+const partnerLogos = [
+  { id: 'partner-logo-1', name: 'TechNova' },
+  { id: 'partner-logo-2', name: 'QuantumLeap' },
+  { id: 'partner-logo-3', name: 'Nexus' },
+  { id: 'partner-logo-4', name: 'InnovateX' },
+];
 
 export default function Partners() {
-    const partnerLogos = partnerLogoIds.map(id => PlaceHolderImages.find(img => img.id === id)).filter(Boolean);
-
   return (
     <section id="partners" className="py-16 md:py-24 bg-secondary/50">
       <div className="container mx-auto px-4">
@@ -15,22 +14,14 @@ export default function Partners() {
             Our Partners
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <GeneratedContent sectionName="Partners" />
+            <p>We are proud to collaborate with leading companies in the blockchain and finance industries. Our partners play a crucial role in our ecosystem, helping us to provide a secure and robust trading platform.</p>
           </div>
         </div>
         <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
           {partnerLogos.map((logo) => (
-            logo && (
-                <div key={logo.id} className="relative h-16 w-40 filter grayscale hover:grayscale-0 transition-all duration-300">
-                    <Image
-                    src={logo.imageUrl}
-                    alt={logo.description}
-                    fill
-                    className="object-contain"
-                    data-ai-hint={logo.imageHint}
-                    />
-                </div>
-            )
+            <div key={logo.id} className="text-2xl font-semibold text-muted-foreground filter grayscale hover:grayscale-0 transition-all duration-300">
+              {logo.name}
+            </div>
           ))}
         </div>
       </div>

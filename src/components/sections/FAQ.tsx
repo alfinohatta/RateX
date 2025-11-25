@@ -4,14 +4,28 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
-import GeneratedContent from '@/components/shared/GeneratedContent';
 
 const faqItems = [
-  'What are synthetic assets?',
-  'How does leveraged trading work on RateX?',
-  'What are the risks involved?',
-  'Is RateX a decentralized platform?',
-  'How do I get started with RateX 3D?',
+  {
+    question: 'What are synthetic assets?',
+    answer: 'Synthetic assets are derivatives that mimic the value of another asset. They allow you to gain exposure to an asset, such as gold or stocks, without owning the underlying asset itself.'
+  },
+  {
+    question: 'How does leveraged trading work on RateX?',
+    answer: 'Leveraged trading on RateX allows you to open positions that are larger than your initial capital. For example, with 10x leverage, a $100 investment controls $1000 worth of the asset. This can amplify both profits and losses.'
+  },
+  {
+    question: 'What are the risks involved?',
+    answer: 'Leveraged trading is a high-risk activity. While it can amplify your gains, it can also magnify your losses. It is important to understand the risks and use risk management tools, such as stop-loss orders.'
+  },
+  {
+    question: 'Is RateX a decentralized platform?',
+    answer: 'Yes, RateX 3D is a fully decentralized exchange built on blockchain technology. This means that you are always in control of your funds, and all trades are settled on-chain.'
+  },
+  {
+    question: 'How do I get started with RateX 3D?',
+    answer: 'To get started, you will need a compatible crypto wallet. Simply connect your wallet to the platform, deposit funds, and you can start trading synthetic assets with leverage.'
+  },
 ];
 
 export default function FAQ() {
@@ -28,10 +42,10 @@ export default function FAQ() {
             {faqItems.map((item, index) => (
               <AccordionItem key={index} value={`item-${index}`}>
                 <AccordionTrigger className="text-lg text-left hover:no-underline">
-                  {item}
+                  {item.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-base text-muted-foreground">
-                  <GeneratedContent sectionName={`FAQ: ${item}`} />
+                  {item.answer}
                 </AccordionContent>
               </AccordionItem>
             ))}

@@ -3,7 +3,6 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
-import GeneratedContent from '@/components/shared/GeneratedContent';
 
 export default function Contact() {
   return (
@@ -14,7 +13,7 @@ export default function Contact() {
             Get In Touch
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <GeneratedContent sectionName="Contact" />
+            <p>Have questions or feedback? We'd love to hear from you. Reach out to us through the form below, and a member of our team will get back to you as soon as possible.</p>
           </div>
         </div>
         <Card className="max-w-2xl mx-auto shadow-2xl">
