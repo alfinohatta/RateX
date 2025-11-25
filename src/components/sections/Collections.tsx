@@ -24,23 +24,28 @@ export default function Collections() {
     <section id="collections" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Composable, Mission-Critical Financial Primitives
+          <h2 className="text-3xl font-bold tracking-tight text-primary drop-shadow-md">
+            Next-Generation Financial Primitives
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>We provide a suite of institutional-grade, fully programmable financial primitives. These are not merely speculative assets; they are composable building blocks for constructing novel financial products, automating complex risk management strategies, and creating new forms of market exposure. Our synthetics operate with the full transparency and verifiable integrity of decentralized infrastructure, enabling a new paradigm of financial engineering.</p>
+            <p>
+              RateX 3D introduces a suite of institutional-grade, fully programmable financial instruments that extend beyond simple speculation. These are composable, atomic primitives designed for sophisticated financial engineering, enabling the creation of novel structured products, automated hedging strategies, and entirely new forms of market exposure. Each synthetic operates with the complete transparency and verifiable integrity of decentralized infrastructure, unlocking a new design space for on-chain finance.
+            </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 [perspective:1000px]">
           {collectionItems.map((item, index) => (
-            <Card key={index} className="overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
-              <CardHeader>
-                <CardTitle>{item.title}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">{item.description}</p>
-              </CardContent>
-            </Card>
+            <div key={index} className="group [transform-style:preserve-3d] transition-transform duration-500 hover:-translate-y-2">
+              <Card className="relative overflow-hidden bg-card/80 backdrop-blur-sm border-white/10 shadow-lg group-hover:shadow-primary/40 h-full [transform:rotateX(var(--rotateX))_rotateY(var(--rotateY))] transition-transform duration-500">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"/>
+                <CardHeader>
+                  <CardTitle>{item.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">{item.description}</p>
+                </CardContent>
+              </Card>
+            </div>
           ))}
         </div>
       </div>

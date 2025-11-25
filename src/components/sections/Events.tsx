@@ -28,16 +28,18 @@ export default function Events() {
     <section id="events" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Protocol Governance & Open Research
+          <h2 className="text-3xl font-bold tracking-tight text-primary drop-shadow-md">
+            Open Development, Adversarial by Design
           </h2>
            <div className="mt-4 text-lg text-muted-foreground">
-            <p>Our development process is transparent by design and adversarial by necessity. We embrace a culture of "show, don't tell," where our protocol's integrity is demonstrated through open-source code, public security audits, and rigorous academic-style research. We invite the global community of experts to scrutinize our work, challenge our assumptions, and participate directly in the protocol's evolution through on-chain governance.</p>
+            <p>
+              Our protocol evolves in the open, subject to constant, rigorous public scrutiny. We operate on a principle of "show, don't tell," where code is law and integrity is demonstrated through action—verifiable code, transparent security audits, and peer-reviewed research. We invite the global community of distributed systems engineers, security researchers, and financial theorists to challenge our work and participate directly in the protocol's evolution via on-chain governance.
+            </p>
           </div>
         </div>
-        <div className="max-w-4xl mx-auto space-y-8">
+        <div className="max-w-4xl mx-auto space-y-8 [perspective:800px]">
             {events.map((event, index) => (
-                <Card key={index} className="shadow-lg hover:shadow-xl transition-shadow">
+                <Card key={index} className="shadow-lg hover:shadow-primary/30 transition-all duration-300 transform hover:-translate-y-1 hover:rotate-x-2 border border-white/5 bg-card/80 backdrop-blur-sm">
                     <CardHeader>
                         <CardTitle>{event.title}</CardTitle>
                         <CardDescription>{event.date}</CardDescription>

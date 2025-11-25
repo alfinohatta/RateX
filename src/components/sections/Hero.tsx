@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Code } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -9,6 +9,18 @@ export default function Hero() {
     >
       <div className="absolute inset-0 bg-background" />
       <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-accent/10" />
+
+      {/* Grid background */}
+      <div className="absolute inset-0 [perspective:1000px] transform-gpu">
+          <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_at_center,white_20%,transparent_75%)] opacity-50"/>
+      </div>
+      
+      {/* Floating Shapes */}
+      <div className="absolute inset-0 overflow-hidden transform-gpu" style={{ perspective: '1000px' }}>
+        <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-primary/20 rounded-full blur-2xl animate-[spin_20s_linear_infinite] [transform-style:preserve-3d] [transform:translateZ(-100px)]" />
+        <div className="absolute bottom-1/4 right-1/4 w-48 h-48 bg-accent/20 rounded-lg blur-3xl animate-[spin_25s_linear_infinite_reverse] [transform-style:preserve-3d] [transform:translateZ(-150px)_rotateX(45deg)]" />
+         <div className="absolute top-1/3 right-1/2 w-24 h-24 bg-green-500/10 rounded-full blur-xl animate-[spin_15s_linear_infinite] [transform-style:preserve-3d] [transform:translateZ(-50px)]" />
+      </div>
 
 
       <div className="relative z-10 container mx-auto px-4 text-center">
@@ -21,11 +33,12 @@ export default function Hero() {
           </p>
         </div>
         <div className="mt-8 flex justify-center gap-4">
-          <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
+          <Button size="lg" className="relative overflow-hidden group bg-primary text-primary-foreground hover:bg-primary/90 transition-transform duration-300 hover:scale-105 shadow-lg hover:shadow-primary/50">
+            <span className="absolute w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"/>
             Launch Trading Terminal <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
-          <Button size="lg" variant="outline" className="text-primary-foreground hover:bg-primary hover:text-primary-foreground border-primary bg-primary/10 hover:border-primary/80">
-            Read the Formal Specification
+          <Button size="lg" variant="outline" className="text-foreground hover:bg-primary/10 hover:text-foreground border-border bg-transparent backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:border-primary/80">
+            <Code className="mr-2 h-5 w-5" /> Read the Specification
           </Button>
         </div>
       </div>

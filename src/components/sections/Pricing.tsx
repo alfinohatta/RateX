@@ -29,18 +29,20 @@ export default function Pricing() {
     <section id="pricing" className="py-16 md:py-24 bg-secondary/50">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight text-primary">
-            A Transparent, Programmatic Fee Structure
+          <h2 className="text-3xl font-bold tracking-tight text-primary drop-shadow-md">
+            Transparent, Algorithmic Fee Structure
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Our fee model is built on the principles of transparency and fairness. Core trading fees are determined algorithmically by the protocol itself and are subject to adjustment via on-chain governance. For professionals requiring dedicated resources, we offer tiers that provide specialized infrastructure and data access without compromising the protocol's core tenet of open, permissionless access for all.</p>
+            <p>
+              The RateX 3D fee structure is engineered for maximum transparency and verifiable fairness. Core trading fees are determined algorithmically by the protocol itself, dynamically adjusting based on market conditions and subject to modification via on-chain governance proposals. For professional and institutional clients requiring dedicated resources, we offer specialized tiers that provide enhanced infrastructure and data access, without ever compromising the protocol's core tenet of open, permissionless access for all.
+            </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {pricingTiers.map((tier) => (
-            <Card key={tier.name} className={`flex flex-col shadow-lg transition-transform duration-300 hover:scale-105 ${tier.isPopular ? 'border-primary shadow-primary/20' : ''}`}>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 [perspective:1500px]">
+          {pricingTiers.map((tier, index) => (
+            <Card key={tier.name} className={`flex flex-col bg-card/80 backdrop-blur-sm border-white/10 shadow-lg transition-all duration-500 ease-out hover:shadow-2xl hover:[transform:translateZ(40px)] ${tier.isPopular ? 'border-primary shadow-primary/20 hover:shadow-primary/40' : 'hover:shadow-accent/20'}`} style={{transitionDelay: `${index * 100}ms`}}>
               <CardHeader className="text-center">
-                {tier.isPopular && <div className="text-sm font-bold text-primary mb-2">PRO-TRADER</div>}
+                {tier.isPopular && <div className="text-sm font-bold text-primary mb-2 tracking-widest">MOST POPULAR</div>}
                 <CardTitle className="text-2xl">{tier.name}</CardTitle>
                 <CardDescription>{tier.description}</CardDescription>
               </CardHeader>
@@ -53,14 +55,14 @@ export default function Pricing() {
                 <ul className="space-y-3">
                   {tier.features.map((feature) => (
                     <li key={feature} className="flex items-center">
-                      <Check className="h-5 w-5 text-green-500 mr-2 flex-shrink-0" />
+                      <Check className="h-5 w-5 text-green-500 mr-3 flex-shrink-0" />
                       <span>{feature}</span>
                     </li>
                   ))}
                 </ul>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant={tier.isPopular ? 'default' : 'outline'}>
+                <Button className="w-full transition-transform duration-300 hover:scale-105" variant={tier.isPopular ? 'default' : 'outline'}>
                   {tier.name === 'Institutional & API' ? 'Contact Sales' : 'Launch Terminal'}
                 </Button>
               </CardFooter>

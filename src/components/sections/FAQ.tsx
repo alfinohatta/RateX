@@ -33,18 +33,18 @@ export default function FAQ() {
     <section id="faq" className="py-16 md:py-24 bg-secondary/50">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Protocol Architecture & Risk Management Systems
+          <h2 className="text-3xl font-bold tracking-tight text-primary drop-shadow-md">
+            Architectural & Risk Systems Interrogation
           </h2>
         </div>
         <div className="max-w-4xl mx-auto">
-          <Accordion type="single" collapsible className="w-full">
+          <Accordion type="single" collapsible className="w-full space-y-4">
             {faqItems.map((item, index) => (
-              <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger className="text-lg text-left hover:no-underline">
+              <AccordionItem key={index} value={`item-${index}`} className="bg-card/50 backdrop-blur-sm border border-white/10 rounded-lg shadow-lg transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
+                <AccordionTrigger className="p-6 text-lg text-left hover:no-underline">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-base text-muted-foreground">
+                <AccordionContent className="px-6 text-base text-muted-foreground">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>

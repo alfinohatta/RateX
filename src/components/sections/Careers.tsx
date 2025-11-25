@@ -30,18 +30,18 @@ export default function Careers() {
     <section id="careers" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Solve Problems at the Frontier of Computer Science & Finance
+          <h2 className="text-3xl font-bold tracking-tight text-primary drop-shadow-md">
+            Build the Unbuildable
           </h2>
            <div className="mt-4 text-lg text-muted-foreground">
             <p>
-              We are not a typical company. We are a globally distributed research collective tackling problems that have no established solutions. We operate at the intersection of cryptography, distributed systems, and quantitative finance. We seek individuals with a demonstrated history of intellectual rigor, a profound commitment to open-source development, and the drive to build financial systems that are provably secure and universally accessible.
+              We are a decentralized research organization committed to solving the most challenging problems at the nexus of distributed systems, cryptography, and financial theory. We don’t offer jobs; we offer missions. We seek profoundly autonomous individuals who possess an obsessive drive for intellectual honesty and a proven capacity for creating category-defining open-source technology. Join us in engineering a financial system that is not only provably secure but verifiably fair and universally accessible.
             </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 [perspective:1000px]">
             {jobOpenings.map((job, index) => (
-                <Card key={index} className="flex flex-col shadow-lg hover:shadow-xl transition-shadow">
+                <Card key={index} className="flex flex-col bg-card/80 backdrop-blur-sm border-white/10 shadow-lg hover:shadow-primary/40 transition-all duration-300 transform hover:-translate-y-2 [transform-style:preserve-3d] hover:[transform:rotateX(5deg)_translateY(-8px)]">
                     <CardHeader>
                         <CardTitle>{job.title}</CardTitle>
                         <CardDescription>{job.location}</CardDescription>
@@ -50,7 +50,7 @@ export default function Careers() {
                         <p className="text-muted-foreground">{job.description}</p>
                     </CardContent>
                     <CardFooter>
-                        <Button variant="outline" className="w-full">
+                        <Button variant="outline" className="w-full bg-primary/10 border-primary/50 hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-105">
                             Submit Encrypted Application <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>
                     </CardFooter>

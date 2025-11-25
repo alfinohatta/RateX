@@ -33,21 +33,23 @@ export default function Testimonials() {
     <section id="testimonials" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tight text-primary">
-            Validated by the Pioneers of On-Chain Finance
+          <h2 className="text-3xl font-bold tracking-tight text-primary drop-shadow-md">
+            Validated by On-Chain Finance Pioneers
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <p>Our protocol is engineered to meet the exacting standards of the most demanding participants in decentralized finance. We are battle-tested and validated by the quantitative funds, DAO treasuries, and leading security researchers who are not just using DeFi, but actively building its future. Below are their unfiltered assessments of our protocol's architecture and security.</p>
+            <p>
+              Our protocol is engineered to meet the exacting standards of the most demanding participants in decentralized finance. It has been battle-tested and validated by the quantitative funds, DAO treasuries, and leading security researchers who are not merely using DeFi, but actively defining its future. These are their unfiltered assessments of the RateX 3D protocol's architecture, security posture, and performance under adversarial conditions.
+            </p>
           </div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {testimonials.map((testimonial) => (
-            <Card key={testimonial.name} className="shadow-lg transition-shadow duration-300 hover:shadow-xl flex flex-col">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 [perspective:1000px]">
+          {testimonials.map((testimonial, index) => (
+            <Card key={testimonial.name} className="group shadow-lg transition-all duration-500 [transform-style:preserve-3d] hover:shadow-primary/30 flex flex-col bg-card/80 backdrop-blur-sm border-white/10 hover:[transform:translateZ(20px)]" style={{'--delay': `${index * 150}ms`} as React.CSSProperties}>
               <CardContent className="pt-6 flex-1 flex flex-col">
                 <p className="text-muted-foreground italic flex-1">"{testimonial.quote}"</p>
                 <div className="flex items-center mt-6">
-                  <Avatar className="h-12 w-12">
-                    <AvatarFallback>{testimonial.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
+                  <Avatar className="h-12 w-12 border-2 border-primary/50 transition-all duration-300 group-hover:scale-110 group-hover:border-primary">
+                    <AvatarFallback className="bg-primary/20 text-primary font-bold">{testimonial.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
                   </Avatar>
                   <div className="ml-4">
                     <p className="font-semibold">{testimonial.name}</p>
