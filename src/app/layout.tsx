@@ -6,7 +6,7 @@ import { Toaster } from '@/components/ui/toaster';
 const inter = Inter({ subsets: ['latin'], variable: '--font-body' });
 
 export const metadata: Metadata = {
-  title: 'RateX 3D',
+  title: 'RateX',
   description:
     'RateX is the world’s first leveraged synthetic yield exchange, offering a platform for users to trade leveraged synthetic assets with enhanced yield opportunities.',
 };
